@@ -1,12 +1,1 @@
-# New Test Document - Version 9
-Testing rollback with formatting fixes!
-
-## Test Details
-- Created: June 26, 2025
-- Purpose: Test rollback formatting
-- **Version**: 9.0 (Formatting test!)
-
-## Goal
-Create a new version to test if the JSON formatting issue is resolved in rollbacks.
-
-This version should rollback cleanly with proper markdown formatting! 🚀
+{"title":"New Test Document - Version 7","markdown":"# New Test Document - Version 7\nThis is a fresh test to verify GitHub wiki synchronization.\n\n## Test Details\n- Created: June 25, 2025\n- Purpose: Verify Git sync with GitHub remote\n- Expected: Document should appear on GitHub wiki\n- **Version**: 7.0 (Advanced testing!)\n\n## Verification Points\n- Document creation through DocSync ✅\n- Git commit and push to GitHub ✅\n- Visibility on GitHub web interface ✅\n- Persistent storage functionality ✅\n\n## Version History Test\n- Version 1-5: Previous versions created ✅\n- Version 6: Post-rollback testing ✅\n- **Version 7: Expanding test dataset** 🔄\n\n## Authentication Testing\n- Testing improved GitHub authentication ✅\n- Verifying rollback functionality with new auth\n- Building more version history for testing\n- **Comprehensive rollback scenario testing**\n\n## New Features Added\n- Enhanced authentication handling\n- Improved Git push operations\n- Better rollback error handling\n- More robust token management\n- **Extended version history tracking**\n\n## Testing Scenarios\n- Multiple version rollbacks\n- Cross-version testing\n- Authentication validation\n- Performance monitoring\n\nLet's see if this works with the updated authentication! 🚀"}
